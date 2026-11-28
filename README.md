@@ -9,56 +9,6 @@
   <img src="https://github-readme-stats-ojd3.vercel.app/api/top-langs?username=nrf24l01&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=dracula&hide_border=false&order=2" height="180" alt="languages graph"  />
 </div>
 
-###
-<div align="center">
-  <img src="https://wakapi.snnlab.ru/api/activity/chart/nrf24l01.svg?dark=true" height="300" alt="wakapi activity chart" />
-  <br />
-  <sub><b>Wakapi Coding Activity</b> — статистика времени программирования</sub>
-
-  <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-795%20hrs%2016%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-155%20hrs%2015%20mins-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.93%20million%20lines%20of%20code-blue?style=flat)
-
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   442 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
-Tuesday                  503 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
-Wednesday                496 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
-Thursday                 498 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
-Friday                   439 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
-Saturday                 607 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
-Sunday                   481 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Europe/Moscow
-
-💬 Programming Languages: 
-Other                    1 min               █████████████████████████   100.00 % 
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-
- Last Updated on 31/10/2026 21:49:50 UTC
-<!--END_SECTION:waka-->
-</div>
-###
-
 <div align="center" style="display: flex; justify-content: space-between; align-items: center; width: 100%; max-width: 1200px;">
   <!-- Icons Section (Left) -->
   <div style="display: flex; flex-wrap: wrap; justify-content: flex-start;">
